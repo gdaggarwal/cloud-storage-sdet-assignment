@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="13" passed="13" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-17T08:41:51 IST" name="Default suite" finished-at="2025-11-17T08:41:58 IST" duration-ms="6743">
+    <groups>
+    </groups>
+    <test started-at="2025-11-17T08:41:51 IST" name="Default test" finished-at="2025-11-17T08:41:58 IST" duration-ms="6743">
+      <class name="com.cloudstorage.tests.FileWorkflowTest">
+        <test-method is-config="true" signature="configureRestAssured()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:51 IST" name="configureRestAssured" finished-at="2025-11-17T08:41:52 IST" duration-ms="547" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureRestAssured -->
+        <test-method signature="concurrentUploadsProduceUniqueIds()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:52 IST" name="concurrentUploadsProduceUniqueIds" description="Parallel uploads succeed and yield unique IDs" finished-at="2025-11-17T08:41:54 IST" duration-ms="2444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- concurrentUploadsProduceUniqueIds -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:54 IST" name="tearDown" finished-at="2025-11-17T08:41:54 IST" duration-ms="226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="deleteUnknownFileFails()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:54 IST" name="deleteUnknownFileFails" description="Deleting an unknown file returns 404" finished-at="2025-11-17T08:41:55 IST" duration-ms="967" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUnknownFileFails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:55 IST" name="tearDown" finished-at="2025-11-17T08:41:55 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="downloadRefreshesLastAccessed()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:55 IST" name="downloadRefreshesLastAccessed" description="Downloading a file refreshes the last_accessed timestamp" finished-at="2025-11-17T08:41:56 IST" duration-ms="312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- downloadRefreshesLastAccessed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:56 IST" name="tearDown" finished-at="2025-11-17T08:41:56 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="downloadUnknownFileFails()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:56 IST" name="downloadUnknownFileFails" description="Downloading an unknown file returns 404" finished-at="2025-11-17T08:41:56 IST" duration-ms="69" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- downloadUnknownFileFails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:56 IST" name="tearDown" finished-at="2025-11-17T08:41:56 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="legalDocumentRetainsWarmTier()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:56 IST" name="legalDocumentRetainsWarmTier" description="Legal document remains in WARM tier for extended dormancy" finished-at="2025-11-17T08:41:56 IST" duration-ms="472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- legalDocumentRetainsWarmTier -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:56 IST" name="tearDown" finished-at="2025-11-17T08:41:56 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="metadataAfterDeleteReturns404()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:56 IST" name="metadataAfterDeleteReturns404" description="Metadata fetch fails once a file is deleted" finished-at="2025-11-17T08:41:57 IST" duration-ms="274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- metadataAfterDeleteReturns404 -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:57 IST" name="tearDown" finished-at="2025-11-17T08:41:57 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="priorityFileStaysHotAfterTiering()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:57 IST" name="priorityFileStaysHotAfterTiering" description="Priority files never leave HOT even after tiering" finished-at="2025-11-17T08:41:57 IST" duration-ms="242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- priorityFileStaysHotAfterTiering -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:57 IST" name="tearDown" finished-at="2025-11-17T08:41:57 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="statsEndpointReflectsCreateAndDelete()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:57 IST" name="statsEndpointReflectsCreateAndDelete" description="Stats endpoint reflects create/delete lifecycle" finished-at="2025-11-17T08:41:57 IST" duration-ms="323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- statsEndpointReflectsCreateAndDelete -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:57 IST" name="tearDown" finished-at="2025-11-17T08:41:57 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testFileUpload()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:57 IST" name="testFileUpload" finished-at="2025-11-17T08:41:57 IST" duration-ms="118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFileUpload -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:57 IST" name="tearDown" finished-at="2025-11-17T08:41:57 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="tieringMovesHotToWarm()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:57 IST" name="tieringMovesHotToWarm" description="Tiering moves stale HOT file to WARM" finished-at="2025-11-17T08:41:57 IST" duration-ms="255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tieringMovesHotToWarm -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:57 IST" name="tearDown" finished-at="2025-11-17T08:41:57 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="updateLastAccessedUnknownFileFails()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:57 IST" name="updateLastAccessedUnknownFileFails" description="Updating last accessed for unknown file returns 404" finished-at="2025-11-17T08:41:58 IST" duration-ms="38" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateLastAccessedUnknownFileFails -->
+        <test-method signature="uploadAndInspectMetadata()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:58 IST" name="uploadAndInspectMetadata" description="Upload -&gt; metadata -&gt; delete happy path" finished-at="2025-11-17T08:41:58 IST" duration-ms="206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- uploadAndInspectMetadata -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:58 IST" name="tearDown" finished-at="2025-11-17T08:41:58 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:58 IST" name="tearDown" finished-at="2025-11-17T08:41:58 IST" duration-ms="27" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="uploadBelowMinimumSizeFails()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:58 IST" name="uploadBelowMinimumSizeFails" description="Uploading files smaller than 1MB fails fast" finished-at="2025-11-17T08:41:58 IST" duration-ms="53" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- uploadBelowMinimumSizeFails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.cloudstorage.tests.FileWorkflowTest@505fc5a4]" started-at="2025-11-17T08:41:58 IST" name="tearDown" finished-at="2025-11-17T08:41:58 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.cloudstorage.tests.FileWorkflowTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

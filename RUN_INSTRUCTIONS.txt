@@ -1,0 +1,15 @@
+Python service (FastAPI)
+1. From the repo root cloud-storage-sdet-assignment-Lucidity move into cloud-storage-sdet-assignment.
+2. Create and activate a virtualenv: python3 -m venv venv && source venv/bin/activate
+3. Install deps: pip install -r requirements.txt
+4. Start the API and leave it running: uvicorn src.storage_service:app --host 0.0.0.0 --port 8988 --reload
+5. Optional quick check (in another terminal, same folder): pytest tests
+
+Java RestAssured tests (TestNG via Maven)
+1. Keep the FastAPI service running on port 8988.
+2. From the repo root, create the sample upload file if you do not already have a 1 MB+ file: dd if=/dev/zero of=java-tests/test-fixtures/sample-5mb.bin bs=1m count=5
+3. Confirm test settings in java-tests/cloud-storage-tests/src/test/resources/test-config.properties (baseUrl should match http://127.0.0.1:8988 and sampleFile should point to the file above).
+4. Move into java-tests/cloud-storage-tests.
+5. Run the suite: mvn clean test (uses testng.xml and writes reports under target/surefire-reports).
+6. To run one class: mvn -Dtest=FileWorkflowTest test
+
