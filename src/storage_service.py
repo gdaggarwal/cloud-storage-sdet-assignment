@@ -8,7 +8,8 @@ from datetime import datetime, timedelta, date
 from enum import Enum
 from typing import Dict, Optional, List, Tuple
 from fastapi import FastAPI, HTTPException, UploadFile, File, Form, status
-from fastapi.responses import JSONResponse
+from fastapi.responses import StreamingResponse  # stream raw bytes instead of forcing JSON encoding
+from io import BytesIO
 from pydantic import BaseModel, Field
 
 app = FastAPI(title="Cloud Storage Tiering Service")
@@ -109,11 +110,19 @@ async def download_file(file_id: str):
     metadata = files_metadata[file_id]
     metadata.last_accessed = datetime.utcnow()
     
-    return {
-        "content": files_content[file_id],
-        "filename": metadata.filename,
-        "content_type": metadata.content_type
-    }
+    # Old approach attempted to JSON-encode raw bytes and crashed for non-UTF8 payloads.
+    # return {
+    #     "content": files_content[file_id],
+    #     "filename": metadata.filename,
+    #     "content_type": metadata.content_type
+    # }
+
+    # Stream bytes with a download-friendly header so curl/Postman can fetch the actual file.
+    return StreamingResponse(
+        BytesIO(files_content[file_id]),
+        media_type=metadata.content_type,
+        headers={"Content-Disposition": f'attachment; filename="{metadata.filename}"'}
+    )
 
 @app.get("/files/{file_id}/metadata", response_model=FileMetadata)
 async def get_file_metadata(file_id: str):

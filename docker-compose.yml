@@ -1,0 +1,28 @@
+services:
+  storage-api:
+    build:
+      context: .
+    container_name: storage-api
+    restart: unless-stopped
+    mem_limit: 512m
+    mem_reservation: 384m
+    ports:
+      - "8988:8988"
+
+  jenkins:
+    build:
+      context: .
+      dockerfile: docker/jenkins/Dockerfile
+    container_name: storage-jenkins
+    restart: unless-stopped
+    mem_limit: 1536m
+    mem_reservation: 1024m
+    ports:
+      - "8186:8080"
+      - "50000:50000"
+    volumes:
+      - jenkins_home:/var/jenkins_home
+      - ./:/workspace
+
+volumes:
+  jenkins_home:

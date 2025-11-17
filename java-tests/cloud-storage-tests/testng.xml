@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="CloudStorageAPISuite" verbose="1" parallel="false">
+    <test name="Functional API Tests">
+        <classes>
+            <class name="com.cloudstorage.tests.FileWorkflowTest"/>
+            <class name="com.cloudstorage.tests.FileNegativeTest"/>
+            <class name="com.cloudstorage.tests.AdminApiTest"/>
+        </classes>
+    </test>
+</suite>
