@@ -10,3 +10,5 @@ httpx==0.25.2
 python-multipart==0.0.6
 pydantic==2.5.2
 pydantic-settings==2.1.0
+pytest-asyncio==0.23.8
+locust~=2.34.0

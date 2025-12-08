@@ -1,0 +1,21 @@
+{
+  "test_files": {
+    "small_file.bin": "1MB",
+    "medium_file.bin": "10MB",
+    "priority_file.bin": "1MB"
+  },
+  "file_sizes": {
+    "1MB": 1048576,
+    "10MB": 10485760
+  },
+  "performance": {
+    "stats_files": 500,
+    "tiering_files": 200,
+    "upload_files": 50,
+    "stats_threshold_ms": 500,
+    "tiering_threshold_s": 1.0
+  },
+  "test_files": {
+    "small_file_name" : "small_file.bin"
+  }
+}
