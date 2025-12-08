@@ -27,10 +27,10 @@ def run_tests(test_type, verbose=False, coverage=False):
         cmd.append("tests/functional/")
     elif test_type == "performance":
         cmd.append("tests/performance/")
-    elif test_type == "fault":
-        cmd.append("tests/fault_injection/")
-    elif test_type == "functional":
-        cmd.append("tests/functional")
+    elif test_type == "system":
+        cmd.append("tests/system/")
+    elif test_type == "integration":
+        cmd.append("tests/integration")
     else:
         print(f"Unknown test type: {test_type}")
         return False
@@ -45,7 +45,7 @@ def main():
         "test_type",
         nargs="?",
         default="all",
-        choices=["all", "functional", "performance", "fault","functional"],
+        choices=["all", "functional", "performance", "system","integration"],
         help="Type of tests to run (default: all)"
     )
     parser.add_argument(
