@@ -1,0 +1,65 @@
+1) Functional Testing
+
+Uploading files
+
+Downloading  files
+
+Getting file metadata
+
+Deleting files
+
+Checking system stats
+
+These tests ensure that the system behaves correctly for valid user inputs.
+
+2) Negative Testing
+
+Negative testing for invalid input.
+
+Examples include:
+
+Uploading files smaller than the allowed size
+
+Downloading files with invalid IDs
+
+Deleting files that do not exist
+
+Requesting metadata for non-existent files
+
+
+3) Integration Testing
+
+Tiering logic execution
+
+File movement between storage tiers
+
+
+4) Boundary Value Testing
+
+Uploading files exactly 1MB (minimum allowed size)
+
+Uploading files near the maximum allowed size
+
+Testing tiering rules at exactly 30 days and 90 days
+
+These tests ensure the system correctly handles edge conditions.
+
+
+5) Performance Testing
+
+Upload throughput
+
+API response times
+
+
+6) Fault Injection Testing
+
+Fault injection testing validates the system’s ability to handle unexpected conditions.
+
+Examples include:
+
+Running tiering when no files exist
+
+Sending invalid file identifiers
+
+Performing operations on missing resources
